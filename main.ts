@@ -1,1 +1,1 @@
-require('./a.cjs');
+require("./a.cjs");

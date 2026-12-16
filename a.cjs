@@ -1,5 +1,6 @@
 // Raw-text scanner (no JSON.parse object graph): path-trie columns, flat
-// id/cell storage, monotonic-rank gap emission, one pieces join.
+// id/cell storage, monotonic-rank gap emission, one pieces join. Numbers
+// and arrays are copied as canonical input text (rules guarantee the form).
 const fs=require('fs');
 const nm=fs.readdirSync('/input')[0],f='/input/'+nm,out='/output/'+nm.slice(0,-3)+'.out';
 const s=fs.readFileSync(f,'utf8'),L=s.length;
